@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document Metadata -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3: Links, Images, Lists &amp; Tables</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Section: Top Navigation Bar -->
+  <nav aria-label="Primary Navigation">
+    <a href="index.html">Home (Capstone)</a> |
+    <a href="task1_structure.html">Task 1: Structure</a> |
+    <a href="task2_formatting.html">Task 2: Formatting</a> |
+    <a href="task3_media_lists_tables.html">Task 3: Media, Lists &amp; Tables</a> |
+    <a href="task4_registration_form.html">Task 4: Registration Form</a> |
+    <a href="task5_semantic.html">Task 5: Semantic HTML</a>
+  </nav>
+  <hr>
+
+  <h1>Task 3: Links, Images, Lists &amp; Tables</h1>
+
+  <!-- Section: Hyperlinks (Internal, Relative, External) -->
+  <section id="links-section">
+    <h2>1. Hyperlinks</h2>
+    <p>Jump to sections on this page using internal anchor links:</p>
+    <ul>
+      <li><a href="#images-section">Jump to Images</a></li>
+      <li><a href="#lists-section">Jump to Lists</a></li>
+      <li><a href="#table-section">Jump to Student Grade Table</a></li>
+    </ul>
+
+    <p>
+      External resources (opening safely in a new tab):
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs — HTML</a> |
+      <a href="https://www.w3.org/TR/html52/" target="_blank" rel="noopener noreferrer">W3C HTML Specification</a>
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- Section: Images -->
+  <section id="images-section">
+    <h2>2. Images</h2>
+    <p>Below are two sample images with descriptive <code>alt</code> attributes, explicit dimensions, and reliable placeholder URLs:</p>
+
+    <figure>
+      <img src="https://placehold.co/600x400?text=HTML5+Web+Development" alt="Placeholder banner reading HTML5 Web Development" width="600" height="400">
+      <figcaption>Figure 1: HTML5 Web Development Banner</figcaption>
+    </figure>
+
+    <figure>
+      <img src="https://placehold.co/400x250?text=Semantic+Markup" alt="Placeholder diagram labeled Semantic Markup" width="400" height="250">
+      <figcaption>Figure 2: Semantic Markup Illustration</figcaption>
+    </figure>
+  </section>
+
+  <hr>
+
+  <!-- Section: Ordered, Unordered, and Nested Lists -->
+  <section id="lists-section">
+    <h2>3. Lists</h2>
+
+    <h3>Ordered List: Steps to Build a Webpage</h3>
+    <ol>
+      <li>Create the HTML5 boilerplate structure.</li>
+      <li>Add semantic headings, paragraphs, and media.</li>
+      <li>Validate the markup and test all links.</li>
+    </ol>
+
+    <h3>Unordered List: Essential HTML5 Tags</h3>
+    <ul>
+      <li><code>&lt;header&gt;</code> and <code>&lt;nav&gt;</code></li>
+      <li><code>&lt;main&gt;</code> and <code>&lt;section&gt;</code></li>
+      <li><code>&lt;table&gt;</code> and <code>&lt;form&gt;</code></li>
+    </ul>
+
+    <h3>Multi-Level Nested List: Frontend Curriculum</h3>
+    <ol>
+      <li>Week 1: HTML5 Fundamentals
+        <ul>
+          <li>Document Structure &amp; Metadata</li>
+          <li>Text Formatting &amp; Semantic Elements</li>
+          <li>Forms, Tables &amp; Accessibility</li>
+        </ul>
+      </li>
+      <li>Week 2: Styling &amp; Layout (Upcoming)
+        <ul>
+          <li>Selectors &amp; Box Model</li>
+          <li>Flexbox &amp; Grid</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <!-- Section: Structured Data Table -->
+  <section id="table-section">
+    <h2>4. Student Grade Sheet Table</h2>
+    <table border="1">
+      <caption>Week 1 HTML5 Assessment Results</caption>
+      <thead>
+        <tr>
+          <th scope="col">Student ID</th>
+          <th scope="col">Student Name</th>
+          <th scope="col">Module</th>
+          <th scope="col">Score (%)</th>
+          <th scope="col">Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">STU-101</th>
+          <td>Aarav Sharma</td>
+          <td>HTML5 Structure &amp; Forms</td>
+          <td>95</td>
+          <td>A+</td>
+        </tr>
+        <tr>
+          <th scope="row">STU-102</th>
+          <td>Priya Patel</td>
+          <td>HTML5 Structure &amp; Forms</td>
+          <td>88</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <th scope="row">STU-103</th>
+          <td>Rohan Verma</td>
+          <td>HTML5 Structure &amp; Forms</td>
+          <td>82</td>
+          <td>B+</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row" colspan="3">Class Average</th>
+          <td>88.3</td>
+          <td>A</td>
+        </tr>
+      </tfoot>
+    </table>
+  </section>
+
+  <p><a href="#links-section">Back to Top</a></p>
+
+</body>
+</html>

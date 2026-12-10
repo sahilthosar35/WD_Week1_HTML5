@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document Metadata -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Tech Academy — Student Portal &amp; Course Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+
+  <!-- Section: Site Header -->
+  <header>
+    <h1>Apex Tech Academy — Student Portal &amp; Course Hub</h1>
+    <p><em>Empowering future software engineers through foundational web standards.</em></p>
+  </header>
+
+  <!-- Section: Top Navigation Bar (All 6 Pages + Internal Anchors) -->
+  <nav aria-label="Primary Navigation">
+    <strong>Assignment Pages:</strong>
+    <a href="index.html">Home (Capstone)</a> |
+    <a href="task1_structure.html">Task 1: Structure</a> |
+    <a href="task2_formatting.html">Task 2: Formatting</a> |
+    <a href="task3_media_lists_tables.html">Task 3: Media, Lists &amp; Tables</a> |
+    <a href="task4_registration_form.html">Task 4: Registration Form</a> |
+    <a href="task5_semantic.html">Task 5: Semantic HTML</a>
+    <br>
+    <strong>On This Page:</strong>
+    <a href="#courses">Courses &amp; Curriculum</a> |
+    <a href="#schedule">Schedule &amp; Fees</a> |
+    <a href="#enroll">Quick Enrollment</a>
+  </nav>
+  <hr>
+
+  <!-- Section: Main Content -->
+  <main>
+
+    <!-- Hero / Welcome Section -->
+    <section id="welcome">
+      <h2>Welcome to the Fall 2026 Cohort</h2>
+      <p>
+        At <strong>Apex Tech Academy</strong>, we believe every great developer starts with <u>rock-solid HTML5 fundamentals</u>.
+        Whether you are learning how browsers parse <b>semantic markup</b> or calculating algorithm complexity like O(n<sup>2</sup>) and chemical-inspired data models like H<sub>2</sub>O-grade purity in data pipelines, our curriculum builds your skills step by step.
+      </p>
+      <figure>
+        <img src="https://placehold.co/700x300?text=Apex+Tech+Academy+Campus" alt="Apex Tech Academy Campus Banner" width="700" height="300">
+        <figcaption>Apex Tech Academy — Fall 2026 Engineering Cohort</figcaption>
+      </figure>
+    </section>
+
+    <hr>
+
+    <!-- Courses & Curriculum Section -->
+    <section id="courses">
+      <h2>Featured Courses &amp; Curriculum</h2>
+
+      <article>
+        <h3>1. HTML5 &amp; Web Accessibility</h3>
+        <p>Master document structure, semantic landmarks, accessible forms, and media embedding.</p>
+        <h4>Learning Objectives (Ordered List):</h4>
+        <ol>
+          <li>Write valid HTML5 boilerplate documents.</li>
+          <li>Structure pages with semantic landmarks.</li>
+          <li>Build accessible tables and registration forms.</li>
+        </ol>
+      </article>
+
+      <article>
+        <h3>2. Full-Stack Web Foundations</h3>
+        <p>Explore how frontend markup connects with backend services and databases.</p>
+        <h4>Prerequisites &amp; Modules (Nested List):</h4>
+        <ul>
+          <li>Prerequisites:
+            <ul>
+              <li>Basic computer literacy</li>
+              <li>Text editor familiarity</li>
+            </ul>
+          </li>
+          <li>Core Modules:
+            <ul>
+              <li>Week 1: Pure HTML5</li>
+              <li>Week 2: Responsive Layouts</li>
+            </ul>
+          </li>
+        </ul>
+      </article>
+
+      <h5>Additional Resources</h5>
+      <h6>External Documentation</h6>
+      <p>
+        Explore official standards at
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>.
+      </p>
+    </section>
+
+    <hr>
+
+    <!-- Schedule & Fees Table Section -->
+    <section id="schedule">
+      <h2>Course Schedule &amp; Fee Structure</h2>
+      <table border="1">
+        <caption>Fall 2026 Course Offerings</caption>
+        <thead>
+          <tr>
+            <th scope="col">Course Code</th>
+            <th scope="col">Course Title</th>
+            <th scope="col">Schedule</th>
+            <th scope="col">Duration</th>
+            <th scope="col">Tuition Fee (USD)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">WEB-101</th>
+            <td>HTML5 &amp; Web Accessibility</td>
+            <td>Mon &amp; Wed, 6:00 PM</td>
+            <td>4 Weeks</td>
+            <td>$150</td>
+          </tr>
+          <tr>
+            <th scope="row">WEB-102</th>
+            <td>Modern UI Architecture</td>
+            <td>Tue &amp; Thu, 6:00 PM</td>
+            <td>6 Weeks</td>
+            <td>$220</td>
+          </tr>
+          <tr>
+            <th scope="row">DAT-201</th>
+            <td>Relational Databases &amp; SQL</td>
+            <td>Sat, 10:00 AM</td>
+            <td>5 Weeks</td>
+            <td>$200</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="4">Bundle Package (All 3 Courses)</th>
+            <td>$500</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- Quick Enrollment / Inquiry Form Section -->
+    <section id="enroll">
+      <h2>Quick Enrollment &amp; Inquiry Form</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Student Inquiry Details</legend>
+
+          <p>
+            <label for="cap-name">Full Name:</label><br>
+            <input type="text" id="cap-name" name="full_name" placeholder="Enter your full name" required>
+          </p>
+
+          <p>
+            <label for="cap-email">Email Address:</label><br>
+            <input type="email" id="cap-email" name="email" placeholder="you@example.com" required>
+          </p>
+
+          <p>
+            <label for="cap-phone">Phone Number:</label><br>
+            <input type="tel" id="cap-phone" name="phone" placeholder="+91-9876543210" required>
+          </p>
+
+          <p>
+            <label for="cap-date">Preferred Start Date:</label><br>
+            <input type="date" id="cap-date" name="start_date" required>
+          </p>
+
+          <p>
+            Study Mode:<br>
+            <input type="radio" id="mode-online" name="study_mode" value="online" required>
+            <label for="mode-online">Online Live</label><br>
+            <input type="radio" id="mode-hybrid" name="study_mode" value="hybrid">
+            <label for="mode-hybrid">Hybrid (Campus + Online)</label>
+          </p>
+
+          <p>
+            <label for="cap-course">Course of Interest:</label><br>
+            <select id="cap-course" name="course" required>
+              <option value="">-- Select a Course --</option>
+              <option value="web-101">WEB-101: HTML5 &amp; Web Accessibility</option>
+              <option value="web-102">WEB-102: Modern UI Architecture</option>
+              <option value="dat-201">DAT-201: Relational Databases &amp; SQL</option>
+            </select>
+          </p>
+
+          <p>
+            Areas of Interest:<br>
+            <input type="checkbox" id="int-frontend" name="interests" value="frontend">
+            <label for="int-frontend">Frontend Development</label><br>
+            <input type="checkbox" id="int-backend" name="interests" value="backend">
+            <label for="int-backend">Backend Engineering</label><br>
+            <input type="checkbox" id="int-a11y" name="interests" value="accessibility">
+            <label for="int-a11y">Web Accessibility</label>
+          </p>
+
+          <p>
+            <label for="cap-notes">Questions or Goals:</label><br>
+            <textarea id="cap-notes" name="notes" rows="4" cols="45" placeholder="Tell us about your learning goals..."></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Submit Inquiry</button>
+            <button type="reset">Clear Form</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <!-- Section: Site Footer -->
+  <footer>
+    <p>&copy; 2026 Apex Tech Academy. Pure HTML5 Capstone Project.</p>
+    <p>Admissions Email: <a href="mailto:admissions@apextech.example.com">admissions@apextech.example.com</a></p>
+    <p><a href="#top">Back to Top</a></p>
+  </footer>
+
+</body>
+</html>
